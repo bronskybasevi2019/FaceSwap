@@ -1,0 +1,5 @@
+{
+  "name": "FaceSwap Beta",
+  "description": "Aplicación para reconocimiento y swapping aleatorio de rostros en imágenes estáticas con capacidades de grabación.",
+  "requestFramePermissions": []
+}
